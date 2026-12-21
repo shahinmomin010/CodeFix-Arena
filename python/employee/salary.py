@@ -1,4 +1,5 @@
 def net_salary(basic, deduction):
+    print("Solved The Problem :- ")
     return basic - deduction  # Intentional bug: deduction should be subtracted.
 
 if __name__ == "__main__":
